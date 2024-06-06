@@ -1,0 +1,3 @@
+Welcome to the FitnessMonitor wiki!
+The basic layout of the FitnessMonitor is in place, eventually storage should be stored using an API instead of local storage.
+When it comes to functionality there is a lot that needs to be added, first and foremost a Skill Tree should be added in the bottom left hand side of the pade that allows the user to add skills they are working on, and their progress on those skills. Below the progress bar I'd like to add a few more progress bars that use the formula of which body part was worked / total workouts for the month so I can tell what was hit the most that month easeier through a visual representation.
